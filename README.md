@@ -8,19 +8,29 @@ O **SONDSP** é um sistema de aplicação e gerenciamento de sondagens educacion
 
 ## Documentação
 
-Cada parte do sistema possui uma documentação específica:
+Toda a documentação técnica e pedagógica do sistema está centralizada na aba "Wiki" do repositório no github:
 
-* [Documentação Técnica Completa (Índice Geral)](./docs/README.md)
-* [Guia Oficial de Níveis e Diretrizes de Sondagem (SME-SP)](./docs/N%C3%ADveis%20e%20Diretrizes%20de%20Sondagem.md)
-* [Documentação geral e fluxo de contribuição](./README.md)
-* [Documentação do back-end](./SONDSP-api/doc/doc.md)
-* [Documentação do front-end](./SONDSP-frontend/doc/doc.md)
+* Documentação Técnica Completa (Índice Geral)
+* Visão Geral, Público e Regras de Negócio
+* Arquitetura, Stack e Diagramas
+* Instalação e Execução Local
+* APIs, Segurança e Integrações
+* Front-end, Rotas e Fluxos de Interface
+* Testes e Qualidade
+* Deploy, Operação e Manutenção
+* Contribuição, Padrões e Histórico
 
 ## Execução local
 
 ### Back-end
 
-Consulte [`SONDSP-api/doc/doc.md`](./SONDSP-api/doc/doc.md) para as configurações do Spring Boot, banco de dados, migrations e acesso ao Swagger.
+Consulte o guia de instalação e execução local para as configurações do Spring Boot, variáveis de ambiente, banco de dados, migrations do Flyway e acesso ao Swagger (`/swagger-ui/index.html`).
+
+```bash
+cd SONDSP-api
+cp .env.example .env
+./gradlew bootRun
+```
 
 ### Front-end
 
