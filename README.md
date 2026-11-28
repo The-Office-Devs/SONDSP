@@ -10,6 +10,8 @@ O **SONDSP** é um sistema de aplicação e gerenciamento de sondagens educacion
 
 Cada parte do sistema possui uma documentação específica:
 
+* [Documentação Técnica Completa (Índice Geral)](./docs/README.md)
+* [Guia Oficial de Níveis e Diretrizes de Sondagem (SME-SP)](./docs/N%C3%ADveis%20e%20Diretrizes%20de%20Sondagem.md)
 * [Documentação geral e fluxo de contribuição](./README.md)
 * [Documentação do back-end](./SONDSP-api/doc/doc.md)
 * [Documentação do front-end](./SONDSP-frontend/doc/doc.md)
